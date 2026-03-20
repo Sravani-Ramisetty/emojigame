@@ -1,0 +1,38 @@
+/* Write your code here. */
+.result-card{
+    background-color: #ffffff30;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    color:#3d3d3d;
+    font-family: Roboto;
+}
+.result-text{
+    text-align: center;
+}
+.result-heading{
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+.score-label{
+    font-size: 18px;
+}
+.score-value{
+    font-size: 24px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+.play-again-btn{
+    background-color: #ffce27;
+    border:none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    outline: none;
+    font-weight: bold;
+}
+.result-img{
+    width: 200px;
+}

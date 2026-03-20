@@ -1,0 +1,28 @@
+/* Write your code here. */
+.navbar {
+  background-color: #6a59ff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  color: #fff;
+  font-family: Roboto;
+}
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+.logo {
+  width: 40px;
+  margin-right: 10px;
+}
+.title {
+  font-size: 20px;
+}
+.score-container {
+  display: flex;
+  gap: 20px;
+}
+.score {
+  font-size: 16px;
+}
